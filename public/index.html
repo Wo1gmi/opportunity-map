@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>opportunity map</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap">
+<div class="top">
+<button id="home"><svg viewBox="0 0 36 36" width="36" height="36" fill="#435bee"><path d="M1 8L11 3V28L1 33ZM13 3L23 8V33L13 28ZM25 8L35 3V28L25 33Z"/></svg>opportunity map</button>
+<div id="update"><span id="stamp"></span><button id="refresh" title="Обновить базу" aria-label="Обновить базу"><i data-lucide="refresh-cw"></i></button></div>
+<button id="fav"><i data-lucide="bookmark"></i>Избранное <b id="num"></b></button>
+</div>
+<nav></nav>
+</div></header>
+<main class="wrap">
+<div id="warning" role="status"></div>
+<div class="tools">
+<label class="search"><i data-lucide="search"></i><input id="q" type="search" aria-label="Поиск" placeholder="Поиск по возможностям"></label>
+<div id="filters"></div>
+<label class="sort"><i data-lucide="arrow-up-down"></i><select id="sort" aria-label="Сортировка"><option value="early">Сначала ближайшие</option><option value="late">Сначала дальние</option><option value="new">Сначала новые</option></select><i data-lucide="chevron-down"></i></label>
+</div>
+<div class="summary"><span id="count" aria-live="polite"></span><button id="reset">Сбросить фильтры</button><label><input type="checkbox" id="active" checked><span></span>Только актуальные</label></div>
+<section></section>
+</main>
+<dialog aria-labelledby="detail-title"></dialog>
+<script src="lucide.js"></script>
+<script src="app.js"></script>
+</html>

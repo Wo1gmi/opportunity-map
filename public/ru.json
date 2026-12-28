@@ -1,0 +1,838 @@
+{
+  "https://cognizant-agenticweb.devpost.com/": {
+    "org": "Cognizant",
+    "title": "Конкурс веб-проектов с ИИ-агентами",
+    "about": "Создайте веб-приложение, в котором ИИ-агенты выполняют задачи пользователя. Проверьте требования к технологиям и демонстрации проекта.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p8",
+    "photoUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://twilio.devpost.com/": {
+    "org": "Twilio",
+    "title": "Хакатон голосовых ИИ-помощников",
+    "about": "Проект должен показать применение искусственного интеллекта в голосовом общении. Сверьте перечень обязательных инструментов Twilio.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p13",
+    "photoUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://cloud9.devpost.com/": {
+    "org": "Cloud9 и JetBrains",
+    "title": "Игровой хакатон «Небо — не предел»",
+    "about": "Задачи связаны с игровой индустрией, анализом данных и машинным обучением. Выберите подходящую номинацию перед разработкой.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p6",
+    "photoUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://cosmohacks.devpost.com/": {
+    "org": "Cosmo Hacks",
+    "title": "Хакатон «Космо» для начинающих",
+    "about": "Открытый выбор темы, в том числе образовательные проекты. Организаторы приглашают участников с небольшим опытом.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p27",
+    "photoUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://pico-space-program.devpost.com/": {
+    "org": "PICO и XR Bootcamp",
+    "title": "Космическая программа PICO с ИИ",
+    "about": "Хакатон для разработчиков виртуальной и дополненной реальности. Проверьте совместимость проекта с устройствами PICO.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p21",
+    "photoUrl": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://nebiusaibuilderhackathon.devpost.com/": {
+    "org": "Nebius",
+    "title": "Хакатон разработчиков ИИ",
+    "about": "Создайте приложение на базе машинного обучения или автоматизируйте рабочий процесс. В описании указано, что участвовать могут и начинающие.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p30",
+    "photoUrl": "https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://zyrelyx-global-ai-hackathon.devpost.com/": {
+    "org": "Zyrelyx",
+    "title": "Международный хакатон по искусственному интеллекту",
+    "about": "Представьте собственный проект на основе ИИ. Среди заявленных направлений есть веб-разработка. Тема проекта свободная.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p11",
+    "photoUrl": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b",
+    "illustrative": true
+  },
+  "https://code-for-humanity.devpost.com/": {
+    "org": "Devpost",
+    "title": "Код на благо общества",
+    "about": "Разработайте технологическое решение общественной задачи. Среди направлений — образование, веб-разработка и искусственный интеллект.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p12",
+    "photoUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://syntax-hacks-2026.devpost.com/": {
+    "org": "Syntax Hacks Team",
+    "title": "Хакатон «Синтаксис»",
+    "about": "Соревнование со свободным выбором темы. Перед началом работы проверьте правила формирования команды и список материалов для оценки.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p7",
+    "photoUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.techstars.com/accelerators/abn-amro-techstars-future-of-finance-accelerator": {
+    "org": "Techstars",
+    "title": "Акселератор «Будущее финансов»",
+    "about": "Для стартапов в области финансовых технологий. Партнёр программы — банк ABN AMRO.",
+    "places": [
+      "Нидерланды"
+    ],
+    "photo": "p22",
+    "photoUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Амстердам"
+  },
+  "https://www.techstars.com/accelerators/northwestern-medicine-healthcare": {
+    "org": "Techstars",
+    "title": "Акселератор медицинских технологий в Чикаго",
+    "about": "Для команд, разрабатывающих решения для здравоохранения совместно с медицинскими организациями.",
+    "places": [
+      "США"
+    ],
+    "photo": "10",
+    "photoUrl": "https://cdn.bfldr.com/70W92OEX/at/sbfv6tjb2r3crgqvm99j379/NorthwesternMed_HeroB_3840x2160.png",
+    "illustrative": false,
+    "city": "Чикаго"
+  },
+  "https://www.techstars.com/accelerators/baltimore-ai-health": {
+    "org": "Techstars",
+    "title": "Искусственный интеллект в медицине в Балтиморе",
+    "about": "Для основателей стартапов, применяющих ИИ в здравоохранении.",
+    "places": [
+      "США"
+    ],
+    "photo": "p18",
+    "photoUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Балтимор"
+  },
+  "https://www.techstars.com/accelerators/birmingham": {
+    "org": "Techstars",
+    "title": "Энергетические технологии в Алабаме",
+    "about": "Программа развития молодых компаний в энергетике.",
+    "places": [
+      "США"
+    ],
+    "photo": "p13",
+    "photoUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Бирмингем"
+  },
+  "https://www.techstars.com/accelerators/anywhere": {
+    "org": "Techstars",
+    "title": "Дистанционный акселератор «Из любой точки»",
+    "about": "Программа с удалённой работой для основателей стартапов. Проверьте, потребуются ли очные встречи.",
+    "places": [
+      "Международный"
+    ],
+    "photo": "p23",
+    "photoUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.techstars.com/accelerators/boston": {
+    "org": "Techstars",
+    "title": "Бостонский акселератор",
+    "about": "Для основателей молодых компаний, которые хотят развивать продукт с наставниками в Бостоне.",
+    "places": [
+      "США"
+    ],
+    "photo": "p24",
+    "photoUrl": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Бостон"
+  },
+  "https://www.techstars.com/accelerators/boulder": {
+    "org": "Techstars",
+    "title": "Акселератор в Боулдере",
+    "about": "Для команд на ранней стадии, которые ищут наставников и партнёров в Колорадо.",
+    "places": [
+      "США"
+    ],
+    "photo": "p31",
+    "photoUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Боулдер"
+  },
+  "https://www.techstars.com/accelerators/chicago": {
+    "org": "Techstars",
+    "title": "Чикагский акселератор",
+    "about": "Программа для технологических команд на ранней стадии развития бизнеса.",
+    "places": [
+      "США"
+    ],
+    "photo": "p0",
+    "photoUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+    "illustrative": true,
+    "city": "Чикаго"
+  },
+  "https://www.techstars.com/accelerators/ohio-state-university-accelerator": {
+    "org": "Techstars",
+    "title": "Акселератор в Колумбусе",
+    "about": "Развитие стартапов при поддержке Университета штата Огайо.",
+    "places": [
+      "США"
+    ],
+    "photo": "p14",
+    "photoUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Колумбус"
+  },
+  "https://www.techstars.com/accelerators/future-of-food": {
+    "org": "Techstars",
+    "title": "Акселератор «Будущее питания»",
+    "about": "Для команд, работающих над технологиями производства и безопасности продуктов питания.",
+    "places": [
+      "США"
+    ],
+    "photo": "18",
+    "photoUrl": "https://cdn.bfldr.com/70W92OEX/at/nwkjnwqngqwxmcnpms9tv47/Future_Of_Food_3840x2160-2001x1125-6d9b425.jpg",
+    "illustrative": false
+  },
+  "https://www.techstars.com/accelerators/permanente-medicine": {
+    "org": "Techstars",
+    "title": "Акселератор решений для здравоохранения",
+    "about": "Программа для основателей медицинских стартапов в партнёрстве с врачебной организацией Permanente Medicine.",
+    "places": [
+      "США"
+    ],
+    "photo": "p29",
+    "photoUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+    "illustrative": true
+  },
+  "https://www.techstars.com/accelerators/london": {
+    "org": "Techstars",
+    "title": "Лондонский акселератор",
+    "about": "Приглашают основателей компаний на ранней стадии из разных стран и отраслей.",
+    "places": [
+      "Великобритания"
+    ],
+    "photo": "20",
+    "photoUrl": "https://cdn.bfldr.com/70W92OEX/at/9fp4jc3p76hp9mwcf8mqqst/London_Hero_3840x2160-1200x675-c2b5ff2.png",
+    "illustrative": false,
+    "city": "Лондон"
+  },
+  "https://www.techstars.com/accelerators/nyc": {
+    "org": "Techstars",
+    "title": "Нью-Йоркский акселератор",
+    "about": "Для основателей стартапов, планирующих развивать бизнес в Нью-Йорке.",
+    "places": [
+      "США"
+    ],
+    "photo": "p22",
+    "photoUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Нью-Йорк"
+  },
+  "https://www.techstars.com/accelerators/space": {
+    "org": "Techstars",
+    "title": "Акселератор космических технологий",
+    "about": "Программа для стартапов космической отрасли и смежных технологических направлений.",
+    "places": [
+      "США"
+    ],
+    "photo": "22",
+    "photoUrl": "https://cdn.bfldr.com/CBWQP80B/at/q4yatl-frabpc-3l08df/3840x2160-hero-starburst.jpg",
+    "illustrative": false
+  },
+  "https://www.techstars.com/accelerators/tokyo": {
+    "org": "Techstars",
+    "title": "Токийский акселератор",
+    "about": "Программа поддержки стартапов в Токио. Уточните условия очного участия и расходы на поездку.",
+    "places": [
+      "Япония"
+    ],
+    "photo": "23",
+    "photoUrl": "https://cdn.bfldr.com/70W92OEX/at/q9hqvxvjkfhvv4ghh3hjc6bg/3840x2160-hero_copy_1-1200x675-128554e.jpg",
+    "illustrative": false,
+    "city": "Токио"
+  },
+  "https://www.techstars.com/accelerators/usc-and-techstars": {
+    "org": "Techstars",
+    "title": "Акселератор Университета Южной Калифорнии",
+    "about": "Поддержка молодых компаний совместно с Университетом Южной Калифорнии.",
+    "places": [
+      "США"
+    ],
+    "photo": "24",
+    "photoUrl": "https://cdn.bfldr.com/CBWQP80B/at/khtfzfw7mx8gr9ccshzx3bp/usc-hero-3840x2160.png",
+    "illustrative": false,
+    "city": "Лос-Анджелес"
+  },
+  "https://www.opportunitiescircle.com/google-mechanical-engineer-internship/": {
+    "org": "Google",
+    "title": "Стажировка инженера-механика",
+    "about": "Для аспирантов, изучающих машиностроение, прикладную механику, строительство или близкие технические дисциплины.",
+    "places": [
+      "Тайвань"
+    ],
+    "photo": "p13",
+    "photoUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/tsinghua-university-amgen-scholars-program/": {
+    "org": "Университет Цинхуа",
+    "title": "Исследовательская программа Amgen в Пекине",
+    "about": "Для студентов бакалавриата университетов Азии, которые хотят поработать над научным проектом.",
+    "places": [
+      "Китай"
+    ],
+    "photo": "u26-0",
+    "photoUrl": "https://www.tsinghua.edu.cn/__local/2/21/04/63393AB5C5F3F9BD8F7B685A152_9A530B97_44B06.jpeg",
+    "illustrative": false,
+    "city": "Пекин"
+  },
+  "https://www.opportunitiescircle.com/google-software-engineering-internship/": {
+    "org": "Google",
+    "title": "Стажировка по программной инженерии",
+    "about": "Летняя работа над программными продуктами для аспирантов предпоследнего года обучения.",
+    "places": [
+      "США"
+    ],
+    "photo": "p7",
+    "photoUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/google-people-analytics-internship/": {
+    "org": "Google",
+    "title": "Стажировка по кадровой аналитике",
+    "about": "Для аспирантов в области организационной психологии, поведения сотрудников и смежных направлений.",
+    "places": [
+      "США"
+    ],
+    "photo": "p29",
+    "photoUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/google-software-developer-internship/": {
+    "org": "Google",
+    "title": "Стажировка разработчика в Канаде",
+    "about": "Для аспирантов, чьи исследования связаны с разработкой программного обеспечения.",
+    "places": [
+      "Канада"
+    ],
+    "photo": "p11",
+    "photoUrl": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/": {
+    "org": "Фонд Кирби",
+    "title": "Летняя стажировка в благотворительном фонде",
+    "about": "Для студентов, переходящих на второй, третий или четвёртый курс. Проверьте требования к месту учёбы и праву на работу в США.",
+    "places": [
+      "США"
+    ],
+    "photo": "p1",
+    "photoUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/rips-summer-internship-in-usa/": {
+    "org": "Калифорнийский университет",
+    "title": "Летняя стажировка по прикладной математике в Лос-Анджелесе",
+    "about": "Международные студенты могут подать заявку, если учатся в вузе США. Обучающиеся за пределами США не подходят.",
+    "places": [
+      "США"
+    ],
+    "photo": "u31",
+    "photoUrl": "https://www.ucla.edu/img/nav-cta-about-janns.png",
+    "illustrative": false,
+    "city": "Лос-Анджелес"
+  },
+  "https://www.opportunitiescircle.com/kyoto-university-amgen-scholars-internship/": {
+    "org": "Киотский университет",
+    "title": "Летняя стажировка Amgen в Киото",
+    "about": "Для студентов бакалавриата вузов Азии. Участники работают над исследовательским проектом в университетской лаборатории.",
+    "places": [
+      "Япония"
+    ],
+    "photo": "u32-9",
+    "photoUrl": "https://www.kyoto-u.ac.jp/sites/default/files/styles/scale_crop_1280x427/public/2023-05/230526_s-2b528e5746966897768eaa50c37a9402.jpg?itok=wWP58eLl",
+    "illustrative": false,
+    "city": "Киото"
+  },
+  "https://www.opportunitiescircle.com/utokyo-amgen-scholars-program-japan/": {
+    "org": "Токийский университет",
+    "title": "Исследовательская программа Amgen в Токио",
+    "about": "Для студентов бакалавриата вузов Азии, желающих получить опыт лабораторных исследований в Японии.",
+    "places": [
+      "Япония"
+    ],
+    "photo": "eu33-11",
+    "photoUrl": "https://www.u-tokyo.ac.jp/content/100116201.jpeg",
+    "illustrative": false,
+    "city": "Токио"
+  },
+  "https://www.opportunitiescircle.com/desy-summer-student-program/": {
+    "org": "Центр синхротронных исследований",
+    "title": "Летняя научная программа в Германии",
+    "about": "Нужно окончить не менее трёх лет очного обучения по физике, естественным наукам или информатике.",
+    "places": [
+      "Германия"
+    ],
+    "photo": "p18",
+    "photoUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/hzdr-summer-student-program-in-germany/": {
+    "org": "Центр Гельмгольца",
+    "title": "Летняя исследовательская программа в Дрездене",
+    "about": "Подходит студентам естественно-научных, медицинских, инженерных и технологических специальностей.",
+    "places": [
+      "Германия"
+    ],
+    "photo": "35",
+    "photoUrl": "https://www.hzdr.de/db/PicOri?pOid=72750",
+    "illustrative": false,
+    "city": "Дрезден"
+  },
+  "https://www.opportunitiescircle.com/commonwealth-study-conferences/": {
+    "org": "Содружество наций",
+    "title": "Поездка на конференцию лидеров Содружества",
+    "about": "Заявители должны быть гражданами и резидентами стран или территорий Содружества. Анкету нужно заполнить за один раз.",
+    "places": [
+      "Австралия",
+      "Новая Зеландия"
+    ],
+    "photo": "p10",
+    "photoUrl": "https://images.unsplash.com/photo-1511578314322-379afb476865",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/heidelberg-laureate-forum-in-germany/": {
+    "org": "Гейдельбергский форум",
+    "title": "Форум лауреатов в Гейдельберге",
+    "about": "Для молодых исследователей математики и информатики, которые хотят встретиться с лауреатами научных премий.",
+    "places": [
+      "Германия"
+    ],
+    "photo": "p26",
+    "photoUrl": "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Гейдельберг"
+  },
+  "https://www.opportunitiescircle.com/global-investigative-journalism-conference/": {
+    "org": "Глобальная сеть журналистов",
+    "title": "Грант на конференцию журналистов-расследователей",
+    "about": "Конференция пройдёт в Роттердаме 19–23 октября 2027 года. Проверьте требования к опыту работы и журналистским материалам.",
+    "places": [
+      "Нидерланды"
+    ],
+    "photo": "p9",
+    "photoUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Роттердам"
+  },
+  "https://www.opportunitiescircle.com/yenching-global-symposium-in-china/": {
+    "org": "Пекинский университет",
+    "title": "Международный симпозиум «Яньцзин»",
+    "about": "Встреча участников из разных стран в Пекине, посвящённая Китаю и его роли в мире. Заявки принимают со всего мира.",
+    "places": [
+      "Китай"
+    ],
+    "photo": "u39-2",
+    "photoUrl": "https://www.pku.edu.cn/Uploads/Picture/2026/11/20/s6b00001878ff5.jpg",
+    "illustrative": false,
+    "city": "Пекин"
+  },
+  "https://www.opportunitiescircle.com/fusep-summer-exchange-program-in-china/": {
+    "org": "Университет науки и техники Китая",
+    "title": "Летний научный обмен в Китае",
+    "about": "Открыт для студентов бакалавриата и последующих ступеней из разных стран. На время программы нужно сохранить статус очного студента домашнего вуза.",
+    "places": [
+      "Китай"
+    ],
+    "photo": "p18",
+    "photoUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/bdsy-summer-program/": {
+    "org": "Йельский университет",
+    "title": "Летняя школа анализа больших данных",
+    "about": "Для студентов бакалавриата. Программа посвящена прикладному анализу больших данных в Йельском университете.",
+    "places": [
+      "США"
+    ],
+    "photo": "u41-1",
+    "photoUrl": "https://www.yale.edu/sites/default/files/styles/homepage_feature_500x282/public/2026_05_17_13-44-58_r5c_0106_copy_0.jpg?itok=m3CEG-9R",
+    "illustrative": false,
+    "city": "Нью-Хейвен"
+  },
+  "https://www.opportunitiescircle.com/techleaders-exchange-program/": {
+    "org": "Программа «Техлидеры»",
+    "title": "Обмен для технологических лидеров",
+    "about": "Принимают граждан и резидентов 16 стран. России в опубликованном перечне нет.",
+    "places": [
+      "США"
+    ],
+    "photo": "p31",
+    "photoUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/fulbright-uk-summer-institutes/": {
+    "org": "Программа Фулбрайта",
+    "title": "Летние институты Фулбрайта в Великобритании",
+    "about": "Требуются гражданство США и действующий американский паспорт. Подходит студентам, планирующим краткосрочное обучение в Великобритании.",
+    "places": [
+      "Великобритания"
+    ],
+    "photo": "p3",
+    "photoUrl": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/nus-amgen-scholars-program/": {
+    "org": "Национальный университет Сингапура",
+    "title": "Научная программа Amgen в Сингапуре и Японии",
+    "about": "Для студентов бакалавриата аккредитованных вузов Азии. Уточните даты исследовательской части и итоговой встречи.",
+    "places": [
+      "Сингапур",
+      "Япония"
+    ],
+    "photo": "p18",
+    "photoUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/global-undergraduate-exchange-program-2027-in-usa-global-ugrad/": {
+    "org": "Программа международного обмена",
+    "title": "Семестровый обмен в США для бакалавров",
+    "about": "К 1 августа 2027 года участнику должно исполниться 18 лет. Проверьте, участвует ли ваша страна в текущем наборе.",
+    "places": [
+      "США"
+    ],
+    "photo": "u47-0",
+    "photoUrl": "https://www.worldlearning.org/wp-content/uploads/2018/03/ugrad-White-House-min.jpg",
+    "illustrative": false
+  },
+  "https://www.opportunitiescircle.com/vienna-biocenter-summer-school/": {
+    "org": "Венский биологический центр",
+    "title": "Летняя школа биологических наук в Вене",
+    "about": "Лабораторная исследовательская программа. Участие открыто для разных гражданств, требования к опыту и курсу указаны на сайте центра.",
+    "places": [
+      "Австрия"
+    ],
+    "photo": "48",
+    "photoUrl": "https://training.vbc.ac.at/fileadmin/_processed_/a/7/csm_Duchek_8257LR_0ed98e7367.jpg",
+    "illustrative": false,
+    "city": "Вена"
+  },
+  "https://www.opportunitiescircle.com/broad-summer-research-program/": {
+    "org": "Институт Броуда",
+    "title": "Летняя программа биомедицинских исследований",
+    "about": "Участник должен быть свободен на все девять недель. Об экзаменах и других обязательствах следует сообщить при подаче заявки.",
+    "places": [
+      "США"
+    ],
+    "photo": "u49-7",
+    "photoUrl": "https://www.broadinstitute.org/files/styles/ct_biosketch_teaser_small_phone/public/HeidiGreulich-BroadInstitute.jpg?itok=ep14nRut",
+    "illustrative": false,
+    "city": "Кембридж"
+  },
+  "https://www.opportunitiescircle.com/nottingham-developing-solutions-masters-scholarship/": {
+    "org": "Ноттингемский университет",
+    "title": "Магистерская стипендия «Решения для развития»",
+    "about": "Для проживающих в Африке, Индии или отдельных странах Содружества. Проверьте перечень стран до подачи заявки.",
+    "places": [
+      "Великобритания"
+    ],
+    "photo": "u50-4",
+    "photoUrl": "https://www.nottingham.ac.uk/Homepage-2021/Images/Tiles/Centre-for-Sustainable-Chemistry.x574c4722.jpg?w=550&h=367&crop=550,250,0,63",
+    "illustrative": false,
+    "city": "Ноттингем"
+  },
+  "https://www.opportunitiescircle.com/university-of-twente-scholarship/": {
+    "org": "Университет Твенте",
+    "title": "Стипендия для магистрантов в Нидерландах",
+    "about": "Сначала нужно получить письмо о зачислении в магистратуру Университета Твенте. Заявка на стипендию подаётся отдельно.",
+    "places": [
+      "Нидерланды"
+    ],
+    "photo": "u51-12",
+    "photoUrl": "https://utwente.becdn.net/.wh/ea/uc/ia456c1fd01020b3b2700eef4f6024e108be5f9f7d6320701c20000000280/campus.avif",
+    "illustrative": false,
+    "city": "Энсхеде",
+    "fee": {
+      "price": "100 €",
+      "note": "Сбор за поступление в магистратуру на факультеты BMS, ET и EEMCS для кандидатов с дипломом, полученным за пределами Нидерландов. При подаче на несколько программ сбор платят один раз.",
+      "url": "https://www.utwente.nl/en/education/master/application-admission/application/application-fee/"
+    }
+  },
+  "https://www.opportunitiescircle.com/royal-thai-government-scholarships/": {
+    "org": "Правительство Таиланда",
+    "title": "Королевские стипендии Таиланда",
+    "about": "Для студентов из Таиланда и других стран Азии. Условия зависят от выбранной программы Азиатского технологического института.",
+    "places": [
+      "Таиланд"
+    ],
+    "photo": "p26",
+    "photoUrl": "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "fee": {
+      "price": "25 USD / 800 THB",
+      "note": "За обработку заявки в институт нужно заплатить 25 долларов США или 800 тайских батов.",
+      "url": "https://ait.ac.th/eligibility/"
+    }
+  },
+  "https://www.opportunitiescircle.com/university-of-luxembourg-scholarships/": {
+    "org": "Люксембургский университет",
+    "title": "Стипендия имени Гийома Дюпе",
+    "about": "Поддержка студентов магистратуры за счёт государственных средств Люксембурга. Проверьте список подходящих программ.",
+    "places": [
+      "Люксембург"
+    ],
+    "photo": "p3",
+    "photoUrl": "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/think-big-scholarships-in-uk/": {
+    "org": "Бристольский университет",
+    "title": "Стипендия «Мысли масштабно»",
+    "about": "Нужно подать заявку на подходящую очную программу в Бристольском университете. Условия для бакалавриата и магистратуры различаются.",
+    "places": [
+      "Великобритания"
+    ],
+    "photo": "p20",
+    "photoUrl": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Бристоль"
+  },
+  "https://www.opportunitiescircle.com/al-qasimi-foundation-doctoral-research-grants/": {
+    "org": "Фонд Аль-Касими",
+    "title": "Грант на докторское исследование в ОАЭ",
+    "about": "Для аспирантов аккредитованных университетов с хорошей академической успеваемостью.",
+    "places": [
+      "ОАЭ"
+    ],
+    "photo": "p29",
+    "photoUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+    "illustrative": true,
+    "city": "Рас-эль-Хайма"
+  },
+  "https://www.opportunitiescircle.com/taiwan-icdf-scholarship-program/": {
+    "org": "Тайваньский фонд сотрудничества",
+    "title": "Стипендия на обучение на Тайване",
+    "about": "Требуется гражданство одной из 52 стран, перечисленных фондом. Проверьте доступные специальности и порядок подачи для вашей страны.",
+    "places": [
+      "Тайвань"
+    ],
+    "photo": "u56-11",
+    "photoUrl": "https://www.icdf.org.tw/wSite/public/Data/f1787044120749.jpg",
+    "illustrative": false
+  },
+  "https://www.opportunitiescircle.com/anso-cas-twas-unesco-phd-scholarship/": {
+    "org": "Академия наук Китая и ЮНЕСКО",
+    "title": "Стипендия для аспирантов в Китае",
+    "about": "Программа докторской подготовки для иностранных кандидатов без гражданства Китая.",
+    "places": [
+      "Китай"
+    ],
+    "photo": "p18",
+    "photoUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/": {
+    "org": "Эразмус Мундус",
+    "title": "Почвоведение и глобальные изменения",
+    "about": "Двухлетняя магистратура на 120 кредитов. Первый семестр проходит в Генте, дальнейший маршрут зависит от специализации. Принимают заявки со всего мира.",
+    "places": [
+      "Бельгия",
+      "Дания",
+      "Германия",
+      "Австрия"
+    ],
+    "photo": "58",
+    "photoUrl": "https://imsoglo.eu/wp-content/uploads/2023/03/IMSOGLO_Agronoom-specialist-onderzoekt-bodemmonster_Aleksandar-Littlewolf-op-Freepik.jpg",
+    "illustrative": false,
+    "locations": [
+      "Гент, Бельгия",
+      "Орхус, Дания",
+      "Гёттинген, Германия",
+      "Вена, Австрия"
+    ]
+  },
+  "https://www.opportunitiescircle.com/swedish-institute-scholarships/": {
+    "org": "Шведский институт",
+    "title": "Стипендия для международных специалистов",
+    "about": "Для граждан 34 стран из списка Шведского института. Жить в стране своего гражданства необязательно.",
+    "places": [
+      "Швеция"
+    ],
+    "photo": "59",
+    "photoUrl": "https://si.se/app/uploads/2017/10/dsc5034-2_fb-1.jpg",
+    "illustrative": false,
+    "fee": {
+      "price": "900 SEK",
+      "note": "Сбор за подачу в магистратуру платят один раз за семестр независимо от числа программ. Обычно он обязателен для заявителей без гражданства ЕС, ЕЭЗ или Швейцарии. Есть исключения.",
+      "url": "https://universityadmissions.se/en/apply-to-masters/pay-your-application-fee-non-eueea-masters/"
+    }
+  },
+  "https://www.opportunitiescircle.com/si-pioneering-women-in-stem-scholarship/": {
+    "org": "Шведский институт",
+    "title": "Стипендия для женщин в науке и технике",
+    "about": "Поддержка женщин, поступающих на технические и естественно-научные направления. Требуется гражданство одной из десяти стран Африки и Азии.",
+    "places": [
+      "Швеция"
+    ],
+    "photo": "p6",
+    "photoUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "fee": {
+      "price": "900 SEK",
+      "note": "Сбор за подачу в магистратуру платят один раз за семестр независимо от числа программ. Обычно он обязателен для заявителей без гражданства ЕС, ЕЭЗ или Швейцарии. Есть исключения.",
+      "url": "https://universityadmissions.se/en/apply-to-masters/pay-your-application-fee-non-eueea-masters/"
+    }
+  },
+  "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/": {
+    "org": "Эдинбургский университет",
+    "title": "Стипендия на дистанционную программу управления бизнесом",
+    "about": "Нужно иметь условное или безусловное предложение о зачислении на онлайн-программу университета.",
+    "places": [
+      "Великобритания"
+    ],
+    "photo": "u61-2",
+    "photoUrl": "https://www.ed.ac.uk/sites/default/files/styles/card_image_top_small/public/2026-02/5.jpg.jpg?itok=h8iHEo7F",
+    "illustrative": false
+  },
+  "https://social.hse.ru/nk/trips": {
+    "org": "НИУ ВШЭ",
+    "title": "Гранты на поездки на научные мероприятия",
+    "about": "Для участия в научных мероприятиях с докладом. Подготовьте подтверждение участия и подайте документы заранее, рассмотрение может занять до двух месяцев.",
+    "places": [
+      "Россия",
+      "Другие страны"
+    ],
+    "photo": "p10",
+    "photoUrl": "https://images.unsplash.com/photo-1511578314322-379afb476865",
+    "illustrative": true
+  },
+  "https://iidf.ru/startups/sprint/": {
+    "org": "ФРИИ",
+    "title": "Спринт",
+    "about": "Бесплатная программа для ИТ-компаний, разрабатывающих решения в сфере интернет-коммуникаций для российского рынка. Проверьте сроки ближайшего отбора.",
+    "places": [
+      "Россия"
+    ],
+    "photo": "eu63-7",
+    "photoUrl": "https://www.iidf.ru/upload/resize_cache/iblock/d2e/xi9qw82e2uhp4lha06tqhazp33t2fqp8/822_510_2/pexels_fauxels_3183184.jpg",
+    "illustrative": false,
+    "city": "Москва"
+  },
+  "https://i.moscow/accelerator": {
+    "org": "Московский инновационный кластер",
+    "title": "Московский акселератор",
+    "about": "Московская программа для команд, развивающих инновационные продукты. Условия отбора зависят от текущего направления акселератора.",
+    "places": [
+      "Россия"
+    ],
+    "photo": "p22",
+    "photoUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Москва"
+  },
+  "https://yandex.ru/yaintern/": {
+    "org": "Яндекс",
+    "title": "Стажировки в Яндексе",
+    "about": "Выберите направление и город в каталоге компании. У каждой позиции свои требования к навыкам, занятости и формату работы.",
+    "places": [
+      "Россия"
+    ],
+    "photo": "p15",
+    "photoUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true
+  },
+  "https://education.tbank.ru/start/": {
+    "org": "Т-Банк",
+    "title": "Т-Старт",
+    "about": "Стажировки в командах банка. Перед заявкой выберите специальность и проверьте график, этапы отбора и условия работы.",
+    "places": [
+      "Россия"
+    ],
+    "photo": "p0",
+    "photoUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+    "illustrative": true
+  },
+  "https://eigtrust.acm.org/trust2027/student-travel-grants/": {
+    "org": "Ассоциация вычислительной техники",
+    "title": "Грант на поездку на конференцию по ответственному ИИ",
+    "about": "Для студентов вузов из разных стран. Предусмотрено до 20 грантов на очное участие в конференции в Вашингтоне. Выберите только один вид поддержки.",
+    "places": [
+      "США"
+    ],
+    "photo": "p9",
+    "photoUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Вашингтон"
+  },
+  "https://www.ycombinator.com/apply": {
+    "org": "Y Combinator",
+    "title": "Акселератор стартапов в Сан-Франциско",
+    "about": "Для основателей стартапов, готовых работать над компанией в Сан-Франциско. Сверьте расписание набора и условия инвестирования.",
+    "places": [
+      "США"
+    ],
+    "photo": "u68-3",
+    "photoUrl": "https://bookface-static.ycombinator.com/assets/ycdc/beforevsnow/airbnb-batch-2-7af0f1a7ce791ae3a8459ac6aeac8cad692caf494e24bcca699fa464849bbf72.jpg",
+    "illustrative": false,
+    "city": "Сан-Франциско"
+  },
+  "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/": {
+    "org": "Дебреценский университет",
+    "title": "Венгерская государственная стипендия в Дебрецене",
+    "about": "Программа для иностранных студентов без гражданства Венгрии. Проверьте список стран-партнёров и требования к номинации.",
+    "places": [
+      "Венгрия"
+    ],
+    "photo": "eu69-12",
+    "photoUrl": "https://edu.unideb.hu/elemek/why2.jpg",
+    "illustrative": false,
+    "city": "Дебрецен"
+  },
+  "https://www.opportunitiescircle.com/kaist-undergraduate-scholarship/": {
+    "org": "Корейский институт науки и технологий",
+    "title": "Стипендия для бакалавров в Южной Корее",
+    "about": "Для иностранных абитуриентов, поступающих на бакалавриат института. Сверьте требования основного конкурса на поступление.",
+    "places": [
+      "Южная Корея"
+    ],
+    "photo": "u70-1",
+    "photoUrl": "https://www.kaist.ac.kr/Upload/en/main/main_visual/20261013163730_00zbgsxjk9k44fjzn1qwqz6ysyp4lr.jpg",
+    "illustrative": false,
+    "city": "Тэджон"
+  },
+  "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/": {
+    "org": "Печский университет",
+    "title": "Государственная стипендия на обучение в Пече",
+    "about": "Для иностранцев из стран, участвующих в программе. Доступные уровни образования и направления зависят от страны заявителя.",
+    "places": [
+      "Венгрия"
+    ],
+    "photo": "p26",
+    "photoUrl": "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1200&q=80",
+    "illustrative": true,
+    "city": "Печ"
+  }
+}
