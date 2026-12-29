@@ -932,7 +932,14 @@
       "name": "ООО «Бесттрип»",
       "inn": "9714046198",
       "url": "https://xfirm.ru/company/9714046198",
-      "source": "https://besttrip.ru/Политика%20в%20отношении%20обработки%20персональных%20данных.pdf"
+      "source": "https://besttrip.ru/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BE%D0%B1%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%9F%D0%94%D0%BD.pdf#page=1"
+    },
+    "https://skinjestique.ru/": {
+      "name": "ИП Бабыкин Алексей Викторович",
+      "inn": "280112738963",
+      "url": "https://skinjestique.ru/contacts/",
+      "source": "https://skinjestique.ru/contacts/",
+      "individual": true
     }
   }
 }
