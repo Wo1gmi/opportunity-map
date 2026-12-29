@@ -117,7 +117,7 @@ function card(x){
  '<div class="info money">'+icon(x.cat===0?'trophy':'wallet')+(job?'Зарплата':x.cat===0?'Призовой фонд':'Финансирование')+' <strong>'+esc(x.money||(job?'Не указана':'Не указано'))+'</strong></div>'+
  (job?'<div class="info experience">'+icon('briefcase')+'Опыт <strong>'+esc(x.experience||'Не указан')+'</strong></div></div>':
  '<div class="info">'+icon('calendar-days')+'<strong>'+(x.end?'До '+format(x.end,true):'Срок не указан')+'</strong>'+(n!==null&&!closed(x)?'<span class="days '+(n<=7?'soon':'')+'">'+left+'</span>':'')+'</div></div>')+
- '<footer>'+(job&&x.published?'Опубликовано ':'Найдено ')+format(x.published||x.found,true)+'<a href="'+esc(/^https?:\/\//.test(url)?url:'#')+'" rel="noopener noreferrer" target="_blank">'+(job?'Вакансия':'На сайт')+' '+icon('arrow-up-right')+'</a></footer></article>'
+ '<footer>'+format(x.published||x.found,true)+'<a href="'+esc(/^https?:\/\//.test(url)?url:'#')+'" rel="noopener noreferrer" target="_blank">'+(job?'Вакансия':'На сайт')+' '+icon('arrow-up-right')+'</a></footer></article>'
 }
 function render(){
  $('#num').textContent=saved.size
@@ -181,11 +181,11 @@ function showDetails(x){
  <p>${esc(x.newCriteria||x.about||(job?'Описание доступно в объявлении работодателя.':'Подробные условия участия доступны на странице организатора.'))}</p>
  ${x.fee?'<h3>Сбор за подачу заявки '+feeTag(x)+'</h3><p>'+esc(x.fee.note)+'</p>'+link(x.fee.url,'Условия оплаты'):''}
  <h3>${job?'Перед откликом':'Перед подачей заявки'}</h3><p>${job?'Проверьте, открыт ли набор. Уточните численность команды, полномочия, фиксированную часть зарплаты и условия премирования.':tips[x.cat]}</p>
- <div class="source">Найдено ${format(x.found,true)} ${x.official?link(x.url,'Источник условий'):''}</div>
+ <div class="source">${format(x.published||x.found,true)} ${x.official?link(x.url,'Источник условий'):''}</div>
  </div><aside>
  <div class="meta"><span class="${statusOf(x)==='Приём открыт'?'green':''}">${statusOf(x)}</span>
  ${n!==null&&!closed(x)?'<b class="days">'+(n===0?'Сегодня':n+' '+plural(n,['день','дня','дней']))+'</b>':''}</div>
- <dl>${job?fact('Компания',x.size)+fact('Опыт',x.experience||'Не указан')+(x.published?fact('Опубликовано',format(x.published,true)):''):fact(x.cat===0?'Сдать проект до':'Подать заявку до',deadline)}
+ <dl>${job?fact('Компания',x.size)+fact('Опыт',x.experience||'Не указан'):fact(x.cat===0?'Сдать проект до':'Подать заявку до',deadline)}
  ${fact('География',x.location)}${fact('Формат',x.mode)}
  ${fact(job?'Зарплата':x.cat===0?'Призовой фонд':'Финансирование',x.money||(job?'Не указана':'Не указано'))}</dl>
  ${link(x.official||x.url,job?'Открыть вакансию':x.official||!x.url.includes('opportunitiescircle.com')?'На сайт программы':'Открыть источник')}
