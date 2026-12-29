@@ -83,10 +83,14 @@ function employer(x){
 }
 function legalEntity(x){
  if(!x.legal)return '<div class="legal-entity">Юрлицо не подтверждено</div>'
- const {name,inn,url,individual,lookup}=x.legal
- const label=individual?'Реквизиты ИП':'Выручка, прибыль и отчётность'
- const note=individual?'Реквизиты ИП':lookup?'Поиск отчётности ФНС по ИНН':label
- return '<div class="legal-entity"><a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(name)+icon('arrow-up-right')+'</a><small>ИНН '+esc(inn)+' · '+note+'</small></div>'
+ const {name,inn,url,individual,financials}=x.legal
+ let note=individual?'Реквизиты ИП':'Нет опубликованных данных о выручке и прибыли'
+ if(financials){
+  const rubles=value=>new Intl.NumberFormat('ru-RU').format(value)+' ₽'
+  const profitLabel=financials.netProfit<0?'Чистый убыток':'Чистая прибыль'
+  note=financials.year+' · Выручка '+rubles(financials.revenue)+' · '+profitLabel+' '+rubles(Math.abs(financials.netProfit))
+ }
+ return '<div class="legal-entity"><a target="_blank" rel="noopener noreferrer" href="'+esc(financials?.source||url)+'">'+esc(name)+icon('arrow-up-right')+'</a><small>ИНН '+esc(inn)+' · '+esc(note)+'</small></div>'
 }
 function jobSummary(x){
  const block=(name,body)=>'<div><strong>'+name+'</strong>'+esc(body||'В объявлении не указаны')+'</div>'

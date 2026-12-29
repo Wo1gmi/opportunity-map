@@ -855,7 +855,13 @@
       "inn": "4705094340",
       "url": "https://www.rusprofile.ru/id/1224700005090",
       "source": "https://labacosmetic.com/politica",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 218530000,
+        "netProfit": -8278000,
+        "source": "https://www.audit-it.ru/buh_otchet/checkxml.php?inn=4705094340&token=f2067&year=2025"
+      }
     },
     "https://dilino.ru/": {
       "name": "ИП Позидис Павлос Александрович",
@@ -869,42 +875,78 @@
       "inn": "1655499858",
       "url": "https://www.rusprofile.ru/id/1231600065289",
       "source": "https://embody.ru/page/oferta",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 287097000,
+        "netProfit": 21854000,
+        "source": "https://e-ecolog.ru/buh/2025/1655499858"
+      }
     },
     "https://thirdopinion.ai/": {
       "name": "ООО «Платформа Третье Мнение»",
       "inn": "7714420229",
       "url": "https://www.rusprofile.ru/id/11273680",
       "source": "https://thirdopinion.ai/about_us",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 133083000,
+        "netProfit": 7280000,
+        "source": "https://e-ecolog.ru/buh/2025/7714420229"
+      }
     },
     "https://euler.team/": {
       "name": "АО «Эйлер Аналитические Технологии»",
       "inn": "9703170348",
       "url": "https://www.rusprofile.ru/id/1247700047924",
       "source": "https://euler.team/legal",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 1446052000,
+        "netProfit": -84488000,
+        "source": "https://e-ecolog.ru/buh/2025/9703170348"
+      }
     },
     "https://bionafarm.ru/": {
       "name": "ООО «Бионафарм»",
       "inn": "7725628067",
       "url": "https://www.rusprofile.ru/id/235398",
       "source": "https://bionafarm.ru/contacts/",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 3038050000,
+        "netProfit": 12106000,
+        "source": "https://b2b.house/company/OOO-BIONAFARM_cf287dfa-4616-4e6f-9304-91f9c29106b9/"
+      }
     },
     "https://moonvit.ru/": {
       "name": "ООО «Мунвит»",
       "inn": "7730325082",
       "url": "https://www.rusprofile.ru/id/1247700449325",
       "source": "https://moonvit.ru/details",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 1859000,
+        "netProfit": -24842000,
+        "source": "https://xfirm.ru/company/7730325082"
+      }
     },
     "https://sportzania.ru/": {
       "name": "ООО «Спортзания»",
       "inn": "7707456016",
       "url": "https://www.rusprofile.ru/id/1217700374165",
       "source": "https://sportzania.ru/about/publichnaya-oferta-courses/",
-      "individual": false
+      "individual": false,
+      "financials": {
+        "year": 2025,
+        "revenue": 169625000,
+        "netProfit": 1599000,
+        "source": "https://b2b.house/company/OOO-SPORTZANIYA_a05ed087-9907-4ebb-8815-b57cd557ffb5/"
+      }
     },
     "https://t.me/fikabooka/": {
       "name": "ИП Аксанова Регина Рависовна",
@@ -932,7 +974,13 @@
       "name": "ООО «Бесттрип»",
       "inn": "9714046198",
       "url": "https://xfirm.ru/company/9714046198",
-      "source": "https://besttrip.ru/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BE%D0%B1%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%9F%D0%94%D0%BD.pdf#page=1"
+      "source": "https://besttrip.ru/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BE%D0%B1%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5%20%D0%9F%D0%94%D0%BD.pdf#page=1",
+      "financials": {
+        "year": 2025,
+        "revenue": 81784000,
+        "netProfit": 2292000,
+        "source": "https://e-ecolog.ru/buh/2025/9714046198"
+      }
     },
     "https://skinjestique.ru/": {
       "name": "ИП Бабыкин Алексей Викторович",
