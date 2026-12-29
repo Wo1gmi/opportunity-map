@@ -134,3 +134,8 @@ h3 .fee{vertical-align:middle;margin-left:4px}
 .employer svg{width:14px;height:14px}
 .unnamed small{display:block;margin-top:3px;font-size:11px;font-weight:400;color:var(--gray)}
 .eyebrow .unnamed{display:inline}
+.cover img[src="0.svg"],.hero img[src="0.svg"]{filter:grayscale(1);opacity:.72}
+.legal-entity{border-top:1px solid #edf0f5;padding-top:8px;margin:0 0 14px;color:var(--gray);font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.legal-entity a{font-size:13px;font-weight:600}
+.legal-entity .lucide{width:13px;height:13px}
+.legal-entity small{display:block;margin-top:2px;font-size:12px}

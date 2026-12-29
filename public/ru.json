@@ -834,5 +834,105 @@
     "photoUrl": "https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1200&q=80",
     "illustrative": true,
     "city": "Печ"
+  },
+  "employers": {
+    "https://sportzania.ru/": {
+      "file": "employers/sportzania.jpg",
+      "url": "https://sportzania.ru/upload/iblock/e14/7a89y1yvposevz2dm538rgielxhbyple/img_sz_banners_01.webp"
+    },
+    "https://gk-rte.ru/": {
+      "file": "employers/rustekhexpert.jpg",
+      "url": "https://gk-rte.ru/upload/iblock/ffb/7fnf1li5wqmbu7xl55x7t9xtj7ccim1c/16.09.240265_resized.jpg"
+    },
+    "https://skinjestique.ru/": {
+      "file": "employers/skinjestique.jpg",
+      "url": "https://skinjestique.ru/upload/resize_cache/webp/iblock/f30/su8ps97q5ondjqnc4vqi00ixv6eut2hk.webp"
+    }
+  },
+  "legalEntities": {
+    "https://labacosmetic.com/": {
+      "name": "ООО «Флегевельт»",
+      "inn": "4705094340",
+      "url": "https://www.rusprofile.ru/id/1224700005090",
+      "source": "https://labacosmetic.com/politica",
+      "individual": false
+    },
+    "https://dilino.ru/": {
+      "name": "ИП Позидис Павлос Александрович",
+      "inn": "260905356906",
+      "url": "https://dilino.ru/contacts-s",
+      "source": "https://dilino.ru/oferta",
+      "individual": true
+    },
+    "https://embody.ru/": {
+      "name": "ООО «Эмбади Ритейл»",
+      "inn": "1655499858",
+      "url": "https://www.rusprofile.ru/id/1231600065289",
+      "source": "https://embody.ru/page/oferta",
+      "individual": false
+    },
+    "https://thirdopinion.ai/": {
+      "name": "ООО «Платформа Третье Мнение»",
+      "inn": "7714420229",
+      "url": "https://www.rusprofile.ru/id/11273680",
+      "source": "https://thirdopinion.ai/about_us",
+      "individual": false
+    },
+    "https://euler.team/": {
+      "name": "АО «Эйлер Аналитические Технологии»",
+      "inn": "9703170348",
+      "url": "https://www.rusprofile.ru/id/1247700047924",
+      "source": "https://euler.team/legal",
+      "individual": false
+    },
+    "https://bionafarm.ru/": {
+      "name": "ООО «Бионафарм»",
+      "inn": "7725628067",
+      "url": "https://www.rusprofile.ru/id/235398",
+      "source": "https://bionafarm.ru/contacts/",
+      "individual": false
+    },
+    "https://moonvit.ru/": {
+      "name": "ООО «Мунвит»",
+      "inn": "7730325082",
+      "url": "https://www.rusprofile.ru/id/1247700449325",
+      "source": "https://moonvit.ru/details",
+      "individual": false
+    },
+    "https://sportzania.ru/": {
+      "name": "ООО «Спортзания»",
+      "inn": "7707456016",
+      "url": "https://www.rusprofile.ru/id/1217700374165",
+      "source": "https://sportzania.ru/about/publichnaya-oferta-courses/",
+      "individual": false
+    },
+    "https://t.me/fikabooka/": {
+      "name": "ИП Аксанова Регина Рависовна",
+      "inn": "026507384301",
+      "url": "https://www.rusprofile.ru/ip/321028000134790",
+      "source": "https://www.rusprofile.ru/ip/321028000134790",
+      "individual": true
+    },
+    "https://deskpoint.ru/": {
+      "name": "ООО «Триггер Технологии»",
+      "inn": "5027348228",
+      "url": "https://bo.nalog.gov.ru/search",
+      "source": "https://deskpoint.ru/",
+      "individual": false,
+      "lookup": true
+    },
+    "https://lokomotivneva.ru/": {
+      "name": "ООО «Локомотив»",
+      "inn": "9703250829",
+      "url": "https://www.tbank.ru/business/contractor/legal/1267700222899/",
+      "source": "https://lokomotivneva.ru/about/",
+      "individual": false
+    },
+    "https://besttrip.ru/": {
+      "name": "ООО «Бесттрип»",
+      "inn": "9714046198",
+      "url": "https://xfirm.ru/company/9714046198",
+      "source": "https://besttrip.ru/Политика%20в%20отношении%20обработки%20персональных%20данных.pdf"
+    }
   }
 }

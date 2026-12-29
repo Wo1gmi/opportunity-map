@@ -55,12 +55,15 @@ function local(x,dict,index){
  const ru=dict[x.url]||x.ru||{}
  const places=ru.places||[/[а-я]/i.test(x.place)?x.place:'За рубежом']
  const fallback=['p8','p6','p10','p3','p14'][x.cat]
+ const employerPhoto=x.cat===5?dict.employers?.[x.companyUrl]:null
+ const legal=x.cat===5?(dict.legalEntities?.[x.companyUrl]||dict.legalEntities?.[x.url]):null
  const photo=ru.photo||fallback
  const photoSource=ru.photoUrl||Object.values(dict).find(a=>a.photo===photo)?.photoUrl
  const title=ru.title||(/^[^a-z]+$/i.test(x.title)?x.title:titles[x.cat]+' · '+x.topic+' № '+(index+1))
  const org=dict[x.url]?.org||x.org||['Девпост','Стажировка','Грант','Учебная программа','Акселератор'][x.cat]
  const location=ru.locations?.join(' · ')||(ru.city?ru.city+', ':'')+places.join(', ')
- return {...x,...ru,raw,title,org,places,location,index,photo,photoSource,illustrative:ru.illustrative??true,
+ const imagePath=x.cat===5?(employerPhoto?.file||'0.svg'):'photos/'+photo+'.jpg'
+ return {...x,...ru,raw,title,org,places,location,index,legal,imagePath,photoSource:x.cat===5?employerPhoto?.url:photoSource,illustrative:x.cat===5?false:ru.illustrative??true,
  place:places.length>2?places.length+' страны':location,
  topic:x.topic==='AR/VR'?'Виртуальная реальность':x.topic}
 }
@@ -78,10 +81,24 @@ function employer(x){
  if(!/^https?:\/\//.test(x.companyUrl||''))return '<div class="unnamed">'+esc(x.org)+'<small>Сайт не указан</small></div>'
  return '<a class="employer" href="'+esc(x.companyUrl)+'" target="_blank" rel="noopener noreferrer" title="'+(x.companyUrl.startsWith('https://t.me/')?'Канал компании':'Сайт компании')+'" >'+esc(x.org)+icon('arrow-up-right')+'</a>'
 }
+function legalEntity(x){
+ if(!x.legal)return '<div class="legal-entity">Юрлицо не подтверждено</div>'
+ const {name,inn,url,individual,lookup}=x.legal
+ const label=individual?'Реквизиты ИП':'Выручка, прибыль и отчётность'
+ const note=individual?'Реквизиты ИП':lookup?'Поиск отчётности ФНС по ИНН':label
+ return '<div class="legal-entity"><a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(name)+icon('arrow-up-right')+'</a><small>ИНН '+esc(inn)+' · '+note+'</small></div>'
+}
 function jobSummary(x){
  const block=(name,body)=>'<div><strong>'+name+'</strong>'+esc(body||'В объявлении не указаны')+'</div>'
  return '<div class="job-summary">'+block('Задачи',x.tasks||x.about)+block('Требования',x.requirements||x.experience)+'</div>'
 }
+document.addEventListener('error',e=>{
+ const img=e.target
+ if(img.tagName==='IMG'&&img.getAttribute('src')?.startsWith('employers/')){
+  img.src='0.svg'
+  img.closest('.hero')?.querySelector('a')?.remove()
+ }
+},true)
 function card(x){
  const n=days(x), isSaved=saved.has(x.url), unknown=x.missing||x.open===null
  const status=statusOf(x)
@@ -89,19 +106,19 @@ function card(x){
  const url=x.official||x.url
  const job=x.cat===5
  const tag=(i,t)=>'<span>'+icon(i)+esc(t)+'</span>'
- return '<article data-index="'+x.index+'"><div class="cover"><img loading="lazy" alt="" src="photos/'+x.photo+'.jpg"><button class="save '+(isSaved?'on':'')+'" data-url="'+esc(x.url)+'" aria-label="'+(isSaved?'Убрать из избранного':'Добавить в избранное')+'" aria-pressed="'+isSaved+'">'+icon('bookmark')+'</button></div>'+
+ return '<article data-index="'+x.index+'"><div class="cover"><img loading="lazy" alt="" src="'+esc(x.imagePath)+'"><button class="save '+(isSaved?'on':'')+'" data-url="'+esc(x.url)+'" aria-label="'+(isSaved?'Убрать из избранного':'Добавить в избранное')+'" aria-pressed="'+isSaved+'">'+icon('bookmark')+'</button></div>'+
  '<div class="content"><div class="meta">'+employer(x)+'<span class="'+(unknown||closed(x)?'':'green')+'">'+status+'</span></div>'+
  '<h2><button class="show" aria-haspopup="dialog">'+esc(x.title)+'</button></h2><div class="tags">'+tag('layers-2',job?x.size:x.topic)+tag('map-pin',x.place)+tag('monitor',x.mode)+feeTag(x)+'</div>'+
- (job?jobSummary(x):'')+
+ (job?legalEntity(x)+jobSummary(x):'')+
  '<div class="info money">'+icon(x.cat===0?'trophy':'wallet')+(job?'Зарплата':x.cat===0?'Призовой фонд':'Финансирование')+' <strong>'+esc(x.money||(job?'Не указана':'Не указано'))+'</strong></div>'+
- (job?(x.experience?'<div class="info">'+icon('briefcase')+'Опыт <strong>'+esc(x.experience)+'</strong></div>':'')+'</div>':
+ (job?'<div class="info experience">'+icon('briefcase')+'Опыт <strong>'+esc(x.experience||'Не указан')+'</strong></div></div>':
  '<div class="info">'+icon('calendar-days')+'<strong>'+(x.end?'До '+format(x.end,true):'Срок не указан')+'</strong>'+(n!==null&&!closed(x)?'<span class="days '+(n<=7?'soon':'')+'">'+left+'</span>':'')+'</div></div>')+
  '<footer>'+(job&&x.published?'Опубликовано ':'Найдено ')+format(x.published||x.found,true)+'<a href="'+esc(/^https?:\/\//.test(url)?url:'#')+'" rel="noopener noreferrer" target="_blank">'+(job?'Вакансия':'На сайт')+' '+icon('arrow-up-right')+'</a></footer></article>'
 }
 function render(){
  $('#num').textContent=saved.size
  const q=$('#q').value.trim().toLowerCase(),sort=$('#sort').value
- let items=base().filter(x=>[x.raw,x.about,x.tasks,x.requirements,x.org,x.title,x.places,x.location,x.place,x.topic,x.mode,x.details,x.criteria,titles[x.cat],x.cat===0?'хакатон':''].join(' ').toLowerCase().includes(q)&&Object.entries(filters).every(([f,v])=>!v||(f==='place'?x.places.includes(v):value(x,f)===v)))
+ let items=base().filter(x=>[x.raw,x.legal?.name,x.legal?.inn,x.about,x.tasks,x.requirements,x.org,x.title,x.places,x.location,x.place,x.topic,x.mode,x.details,x.criteria,titles[x.cat],x.cat===0?'хакатон':''].join(' ').toLowerCase().includes(q)&&Object.entries(filters).every(([f,v])=>!v||(f==='place'?x.places.includes(v):value(x,f)===v)))
  if(tab===5)items.sort((a,b)=>(sort==='paid'?Number(!!b.money)-Number(!!a.money):0)||(b.published||b.found).localeCompare(a.published||a.found))
  else items.sort((a,b)=>sort==='new'?b.found.localeCompare(a.found):(!a.end)-(!b.end)||a.end.localeCompare(b.end)*(sort==='early'?1:-1))
  if(tab===5&&items.length<31&&!q&&!Object.values(filters).some(Boolean))$('#count').title='Подходящих вакансий сейчас меньше 31'
@@ -149,12 +166,13 @@ function showDetails(x){
  const n=days(x)
  modal.innerHTML=`
  <button class="close" autofocus aria-label="Закрыть">${icon('x')}</button>
- <div class="hero"><img src="photos/${x.photo}.jpg" alt="">
- ${link(x.photoSource,x.illustrative?'Тематическое фото':'Фото с сайта организации')}</div>
+ <div class="hero"><img src="${esc(x.imagePath)}" alt="">
+ ${x.photoSource?link(x.photoSource,x.illustrative?'Тематическое фото':job?'Фото с сайта компании':'Фото с сайта организации'):''}</div>
  <div class="body"><div class="main">
  <div class="eyebrow">${esc(titles[x.cat])} · ${employer(x)}</div>
  <h1 id="detail-title">${esc(x.title)}</h1>
- ${job?jobSummary(x):''}
+ ${job?legalEntity(x)+jobSummary(x):''}
+ ${job&&x.legal?link(x.legal.source,'Источник реквизитов'):''}
  <h3>${job?'Об объявлении':'О программе и участниках'}</h3>
  <p>${esc(x.newCriteria||x.about||(job?'Описание доступно в объявлении работодателя.':'Подробные условия участия доступны на странице организатора.'))}</p>
  ${x.fee?'<h3>Сбор за подачу заявки '+feeTag(x)+'</h3><p>'+esc(x.fee.note)+'</p>'+link(x.fee.url,'Условия оплаты'):''}
