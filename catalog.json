@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:10:44",
+  "updated": "2026-12-30T13:51:38",
   "items": [
     {
       "cat": 5,
@@ -2177,25 +2177,6 @@
     },
     {
       "cat": 3,
-      "url": "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/",
-      "title": "Erasmus Mundus IMSOGLO Scholarship 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-02-28",
-      "place": "Austria",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Стипендии",
-      "found": "2026-12-28",
-      "official": "https://imsoglo.eu/programme/",
-      "travel": false,
-      "criteria": [
-        "The European scholarship is open to students from all over the world."
-      ]
-    },
-    {
-      "cat": 3,
       "url": "https://www.opportunitiescircle.com/anso-cas-twas-unesco-phd-scholarship/",
       "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship in China 2027",
       "org": "Opportunities Circle",
@@ -2211,6 +2192,52 @@
       "travel": true,
       "criteria": [
         "To be eligible for this scholarship, applicants must not possess Chinese citizenship."
+      ]
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/heilongjiang-university-csc-scholarship/",
+      "title": "Heilongjiang University CSC Scholarship 2027 in China",
+      "org": "Opportunities Circle",
+      "end": "2027-02-28",
+      "place": "Китай",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Стипендии",
+      "found": "2026-12-30",
+      "criteria": [
+        "Applicants must be non-Chinese citizens in good health."
+      ],
+      "official": "https://hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
+      "travel": false,
+      "ru": {
+        "title": "Стипендия CSC Хэйлунцзянского университета 2027 в Китае",
+        "org": "Opportunities Circle",
+        "places": [
+          "Китай"
+        ],
+        "about": "Кандидаты должны быть негражданами Китая и иметь хорошее здоровье."
+      }
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/",
+      "title": "Erasmus Mundus IMSOGLO Scholarship 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-02-28",
+      "place": "Austria",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Стипендии",
+      "found": "2026-12-28",
+      "official": "https://imsoglo.eu/programme/",
+      "travel": false,
+      "criteria": [
+        "The European scholarship is open to students from all over the world."
       ]
     },
     {
@@ -2249,25 +2276,6 @@
       "travel": true,
       "criteria": [
         "Applicants must be female citizens of one of the ten eligible countries in Africa and Asia (Bangladesh, Kenya, Indonesia, Malaysia, Philippines, Nigeria, Rwanda, Thailand, South Africa, Vietnam)."
-      ]
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
-      "title": "Edinburgh Online MBA Diversity Scholarships 2027 in UK",
-      "org": "Opportunities Circle",
-      "end": "2027-02-17",
-      "place": "Online",
-      "mode": "Онлайн",
-      "topic": "Стипендия",
-      "money": "Частичное покрытие",
-      "open": true,
-      "source": "Стипендии",
-      "found": "2026-12-28",
-      "official": "https://www.business-school.ed.ac.uk/scholarships/online-mba-diversity",
-      "travel": false,
-      "criteria": [
-        "Applicants must have received a conditional or unconditional offer for the University of Edinburgh Online MBA programme."
       ]
     },
     {
@@ -2367,6 +2375,26 @@
       "open": null,
       "source": "Справочник",
       "found": "2026-12-28"
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
+      "title": "Edinburgh Online MBA Diversity Scholarships 2027 in UK",
+      "org": "Opportunities Circle",
+      "end": "2027-02-17",
+      "place": "Online",
+      "mode": "Онлайн",
+      "topic": "Стипендия",
+      "money": "Частичное покрытие",
+      "open": null,
+      "source": "Стипендии",
+      "found": "2026-12-28",
+      "official": "https://www.business-school.ed.ac.uk/scholarships/online-mba-diversity",
+      "travel": false,
+      "criteria": [
+        "Applicants must have received a conditional or unconditional offer for the University of Edinburgh Online MBA programme."
+      ],
+      "missing": true
     }
   ],
   "failed": []
