@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:51:38",
+  "updated": "2026-12-31T14:08:00",
   "items": [
     {
       "cat": 5,
@@ -1106,63 +1106,6 @@
       "found": "2026-12-29"
     },
     {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
-      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-01-15",
-      "place": "Hungary",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
-      "travel": false,
-      "criteria": [
-        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
-      ]
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
-      "title": "University of Pecs Scholarship 2027 in Hungary",
-      "org": "Opportunities Circle",
-      "end": "2027-01-15",
-      "place": "Hungary",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://international.pte.hu/stipendium-hungaricum-scholarship-program",
-      "travel": false,
-      "criteria": [
-        "International students from eligible countries can apply (except EU/EE nationals)."
-      ]
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/kaist-undergraduate-scholarship/",
-      "title": "KAIST Undergraduate Scholarship 2027 in South Korea",
-      "org": "Opportunities Circle",
-      "end": "2027-01-14",
-      "place": "South Korea",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-      "travel": false,
-      "criteria": [
-        "All international students applying for KAIST International Student Admission can apply for the scholarship."
-      ]
-    },
-    {
       "cat": 0,
       "url": "https://cognizant-agenticweb.devpost.com/",
       "title": "Open Agentic Web Challenge",
@@ -1285,7 +1228,7 @@
       "place": "Международный",
       "mode": "Онлайн",
       "topic": "ИИ",
-      "money": "$15 000",
+      "money": "$14 375",
       "open": true,
       "details": [
         "Machine Learning/AI",
@@ -1706,25 +1649,6 @@
     },
     {
       "cat": 1,
-      "url": "https://www.opportunitiescircle.com/kyoto-university-amgen-scholars-internship/",
-      "title": "KYOTO University Amgen Scholars Internship 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-02-01",
-      "place": "Япония",
-      "mode": "Очно",
-      "topic": "Стажировка",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Стажировки",
-      "found": "2026-12-28",
-      "official": "https://www.kyoto-u.ac.jp/en/news/2026-11-02",
-      "travel": true,
-      "criteria": [
-        "Applicants must be undergraduate students attending colleges or universities in Asia that award a bachelor’s degree or its equivalent."
-      ]
-    },
-    {
-      "cat": 1,
       "url": "https://www.opportunitiescircle.com/utokyo-amgen-scholars-program-japan/",
       "title": "UTokyo Amgen Scholars Program in Japan 2027",
       "org": "Opportunities Circle",
@@ -1740,6 +1664,25 @@
       "travel": true,
       "criteria": [
         "Applicants must be undergraduate students attending colleges or universities across the Asia region that award a bachelor’s degree or its equivalent."
+      ]
+    },
+    {
+      "cat": 1,
+      "url": "https://www.opportunitiescircle.com/kyoto-university-amgen-scholars-internship/",
+      "title": "KYOTO University Amgen Scholars Internship 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-02-01",
+      "place": "Япония",
+      "mode": "Очно",
+      "topic": "Стажировка",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Стажировки",
+      "found": "2026-12-28",
+      "official": "https://www.kyoto-u.ac.jp/en/news/2026-11-02",
+      "travel": true,
+      "criteria": [
+        "Applicants must be undergraduate students attending colleges or universities in Asia that award a bachelor’s degree or its equivalent."
       ]
     },
     {
@@ -1850,6 +1793,161 @@
       "travel": true,
       "criteria": [
         "Applicants from all around the world can apply for the Global Symposium in China."
+      ]
+    },
+    {
+      "cat": 2,
+      "url": "https://social.hse.ru/nk/trips",
+      "title": "Гранты на поездки на научные мероприятия",
+      "org": "НИУ ВШЭ",
+      "end": "",
+      "place": "Россия и другие страны",
+      "mode": "Очно",
+      "topic": "Наука",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://www.ycombinator.com/apply",
+      "title": "Y Combinator Batch",
+      "org": "Y Combinator",
+      "end": "",
+      "place": "США",
+      "mode": "Очно",
+      "topic": "Стартапы",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://iidf.ru/startups/sprint/",
+      "title": "Спринт",
+      "org": "ФРИИ",
+      "end": "",
+      "place": "Москва",
+      "mode": "Онлайн",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://i.moscow/accelerator",
+      "title": "Московский акселератор",
+      "org": "Московский инновационный кластер",
+      "end": "",
+      "place": "Москва",
+      "mode": "Уточнить формат",
+      "topic": "Инновации",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 1,
+      "url": "https://yandex.ru/yaintern/",
+      "title": "Стажировки в Яндексе",
+      "org": "Яндекс",
+      "end": "",
+      "place": "Россия",
+      "mode": "Разные форматы",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 1,
+      "url": "https://education.tbank.ru/start/",
+      "title": "Т-Старт",
+      "org": "Т-Банк",
+      "end": "",
+      "place": "Россия",
+      "mode": "Разные форматы",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 2,
+      "url": "https://eigtrust.acm.org/trust2027/student-travel-grants/",
+      "title": "ACM TRUST 2027 — Student Travel Grants",
+      "org": "ACM",
+      "end": "2027-01-15",
+      "place": "За рубежом",
+      "mode": "Очно",
+      "topic": "Конференция",
+      "money": "$750–1 000",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
+      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-01-15",
+      "place": "Hungary",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
+      "travel": false,
+      "criteria": [
+        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
+      ]
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
+      "title": "University of Pecs Scholarship 2027 in Hungary",
+      "org": "Opportunities Circle",
+      "end": "2027-01-15",
+      "place": "Hungary",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://international.pte.hu/stipendium-hungaricum-scholarship-program",
+      "travel": false,
+      "criteria": [
+        "International students from eligible countries can apply (except EU/EE nationals)."
+      ]
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/kaist-undergraduate-scholarship/",
+      "title": "KAIST Undergraduate Scholarship 2027 in South Korea",
+      "org": "Opportunities Circle",
+      "end": "2027-01-14",
+      "place": "South Korea",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+      "travel": false,
+      "criteria": [
+        "All international students applying for KAIST International Student Admission can apply for the scholarship."
       ]
     },
     {
@@ -2279,104 +2377,6 @@
       ]
     },
     {
-      "cat": 2,
-      "url": "https://social.hse.ru/nk/trips",
-      "title": "Гранты на поездки на научные мероприятия",
-      "org": "НИУ ВШЭ",
-      "end": "",
-      "place": "Россия и другие страны",
-      "mode": "Очно",
-      "topic": "Наука",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://www.ycombinator.com/apply",
-      "title": "Y Combinator Batch",
-      "org": "Y Combinator",
-      "end": "",
-      "place": "США",
-      "mode": "Очно",
-      "topic": "Стартапы",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://iidf.ru/startups/sprint/",
-      "title": "Спринт",
-      "org": "ФРИИ",
-      "end": "",
-      "place": "Москва",
-      "mode": "Онлайн",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://i.moscow/accelerator",
-      "title": "Московский акселератор",
-      "org": "Московский инновационный кластер",
-      "end": "",
-      "place": "Москва",
-      "mode": "Уточнить формат",
-      "topic": "Инновации",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 1,
-      "url": "https://yandex.ru/yaintern/",
-      "title": "Стажировки в Яндексе",
-      "org": "Яндекс",
-      "end": "",
-      "place": "Россия",
-      "mode": "Разные форматы",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 1,
-      "url": "https://education.tbank.ru/start/",
-      "title": "Т-Старт",
-      "org": "Т-Банк",
-      "end": "",
-      "place": "Россия",
-      "mode": "Разные форматы",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 2,
-      "url": "https://eigtrust.acm.org/trust2027/student-travel-grants/",
-      "title": "ACM TRUST 2027 — Student Travel Grants",
-      "org": "ACM",
-      "end": "2027-01-15",
-      "place": "За рубежом",
-      "mode": "Очно",
-      "topic": "Конференция",
-      "money": "$750–1 000",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
       "cat": 3,
       "url": "https://www.opportunitiescircle.com/edinburgh-online-mba-diversity-scholarships/",
       "title": "Edinburgh Online MBA Diversity Scholarships 2027 in UK",
@@ -2397,5 +2397,9 @@
       "missing": true
     }
   ],
-  "failed": []
+  "failed": [
+    "Бакалавриат",
+    "Обмен",
+    "Стипендии"
+  ]
 }
