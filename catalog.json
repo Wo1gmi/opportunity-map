@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:08:00",
+  "updated": "2027-01-01T14:14:49",
   "items": [
     {
       "cat": 5,
@@ -1106,6 +1106,44 @@
       "found": "2026-12-29"
     },
     {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
+      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-01-15",
+      "place": "Hungary",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
+      "travel": false,
+      "criteria": [
+        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
+      ]
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
+      "title": "University of Pecs Scholarship 2027 in Hungary",
+      "org": "Opportunities Circle",
+      "end": "2027-01-15",
+      "place": "Hungary",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://international.pte.hu/stipendium-hungaricum-scholarship-program",
+      "travel": false,
+      "criteria": [
+        "International students from eligible countries can apply (except EU/EE nationals)."
+      ]
+    },
+    {
       "cat": 0,
       "url": "https://cognizant-agenticweb.devpost.com/",
       "title": "Open Agentic Web Challenge",
@@ -1221,19 +1259,17 @@
     },
     {
       "cat": 0,
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "title": "Zyrelyx Global AI Hackathon",
-      "org": "Zyrelyx",
-      "end": "2026-12-31",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "title": "Syntax Hacks 2026",
+      "org": "Syntax Hacks Team",
+      "end": "2027-01-17",
       "place": "Международный",
       "mode": "Онлайн",
-      "topic": "ИИ",
-      "money": "$14 375",
+      "topic": "Разработка",
+      "money": "",
       "open": true,
       "details": [
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web"
+        "Open Ended"
       ],
       "source": "Devpost",
       "found": "2026-12-28"
@@ -1259,20 +1295,30 @@
     },
     {
       "cat": 0,
-      "url": "https://syntax-hacks-2026.devpost.com/",
-      "title": "Syntax Hacks 2026",
-      "org": "Syntax Hacks Team",
-      "end": "2027-01-17",
+      "url": "https://learn-specs.devpost.com/",
+      "title": "Learn AR with SPECS",
+      "org": "Devpost",
+      "end": "2027-01-25",
       "place": "Международный",
       "mode": "Онлайн",
-      "topic": "Разработка",
-      "money": "",
+      "topic": "AR/VR",
+      "money": "$2 500",
       "open": true,
       "details": [
-        "Open Ended"
+        "AR/VR",
+        "Machine Learning/AI",
+        "Design"
       ],
       "source": "Devpost",
-      "found": "2026-12-28"
+      "found": "2027-01-01",
+      "ru": {
+        "title": "Изучите AR с помощью Specs",
+        "org": "Devpost",
+        "places": [
+          "Международный"
+        ],
+        "about": ""
+      }
     },
     {
       "cat": 4,
@@ -1554,25 +1600,6 @@
     },
     {
       "cat": 1,
-      "url": "https://www.opportunitiescircle.com/google-software-developer-internship/",
-      "title": "Google Software Developer Internship 2027 in Canada",
-      "org": "Opportunities Circle",
-      "end": "2027-02-26",
-      "place": "Канада",
-      "mode": "Очно",
-      "topic": "Стажировка",
-      "money": "Оплачивается",
-      "open": true,
-      "source": "Стажировки",
-      "found": "2026-12-28",
-      "official": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966-software-developer-intern-phd-summer-2027?target_level=INTERN_AND_APPRENTICE&page=2",
-      "travel": false,
-      "criteria": [
-        "To be eligible for this internship by Google, candidates should currently be enrolled in a PhD program with a focus on subjects in software development or other relevant technical fields."
-      ]
-    },
-    {
-      "cat": 1,
       "url": "https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/",
       "title": "FM Kirby Foundation Summer Internship Program 2027",
       "org": "Opportunities Circle",
@@ -1588,6 +1615,25 @@
       "travel": false,
       "criteria": [
         "First, the FM Kirby Foundation Summer Internship Program is for college students entering their sophomore, junior, or senior year in the 2027-2028 academic year."
+      ]
+    },
+    {
+      "cat": 1,
+      "url": "https://www.opportunitiescircle.com/google-software-developer-internship/",
+      "title": "Google Software Developer Internship 2027 in Canada",
+      "org": "Opportunities Circle",
+      "end": "2027-02-26",
+      "place": "Канада",
+      "mode": "Очно",
+      "topic": "Стажировка",
+      "money": "Оплачивается",
+      "open": true,
+      "source": "Стажировки",
+      "found": "2026-12-28",
+      "official": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966-software-developer-intern-phd-summer-2027?target_level=INTERN_AND_APPRENTICE&page=2",
+      "travel": false,
+      "criteria": [
+        "To be eligible for this internship by Google, candidates should currently be enrolled in a PhD program with a focus on subjects in software development or other relevant technical fields."
       ]
     },
     {
@@ -1706,22 +1752,30 @@
     },
     {
       "cat": 1,
-      "url": "https://www.opportunitiescircle.com/hzdr-summer-student-program-in-germany/",
-      "title": "HZDR Summer Student Program in Germany 2027",
+      "url": "https://www.opportunitiescircle.com/nims-internship-program/",
+      "title": "NIMS Internship Program 2027 in Japan",
       "org": "Opportunities Circle",
-      "end": "2027-01-24",
-      "place": "Германия",
+      "end": "2027-01-29",
+      "place": "Япония",
       "mode": "Очно",
       "topic": "Стажировка",
-      "money": "Частичное покрытие",
+      "money": "Оплачивается",
       "open": true,
       "source": "Стажировки",
-      "found": "2026-12-28",
-      "official": "https://www.hzdr.de/db/Cms?pNid=2519",
-      "travel": true,
+      "found": "2027-01-01",
       "criteria": [
-        "To be eligible, applicants should currently be a university student studying natural sciences, life sciences, medicine, engineering, technology or related fields."
-      ]
+        "Applicants must be current undergraduate or graduate students."
+      ],
+      "official": "https://www.nims.go.jp/eng/hr-development/internship.html",
+      "travel": true,
+      "ru": {
+        "title": "Программа стажировок NIMS 2027 в Японии",
+        "org": "Opportunities Circle",
+        "places": [
+          "Япония"
+        ],
+        "about": "Кандидаты должны быть действующими студентами или аспирантами."
+      }
     },
     {
       "cat": 2,
@@ -1793,161 +1847,6 @@
       "travel": true,
       "criteria": [
         "Applicants from all around the world can apply for the Global Symposium in China."
-      ]
-    },
-    {
-      "cat": 2,
-      "url": "https://social.hse.ru/nk/trips",
-      "title": "Гранты на поездки на научные мероприятия",
-      "org": "НИУ ВШЭ",
-      "end": "",
-      "place": "Россия и другие страны",
-      "mode": "Очно",
-      "topic": "Наука",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://www.ycombinator.com/apply",
-      "title": "Y Combinator Batch",
-      "org": "Y Combinator",
-      "end": "",
-      "place": "США",
-      "mode": "Очно",
-      "topic": "Стартапы",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://iidf.ru/startups/sprint/",
-      "title": "Спринт",
-      "org": "ФРИИ",
-      "end": "",
-      "place": "Москва",
-      "mode": "Онлайн",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 4,
-      "url": "https://i.moscow/accelerator",
-      "title": "Московский акселератор",
-      "org": "Московский инновационный кластер",
-      "end": "",
-      "place": "Москва",
-      "mode": "Уточнить формат",
-      "topic": "Инновации",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 1,
-      "url": "https://yandex.ru/yaintern/",
-      "title": "Стажировки в Яндексе",
-      "org": "Яндекс",
-      "end": "",
-      "place": "Россия",
-      "mode": "Разные форматы",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 1,
-      "url": "https://education.tbank.ru/start/",
-      "title": "Т-Старт",
-      "org": "Т-Банк",
-      "end": "",
-      "place": "Россия",
-      "mode": "Разные форматы",
-      "topic": "ИТ",
-      "money": "",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 2,
-      "url": "https://eigtrust.acm.org/trust2027/student-travel-grants/",
-      "title": "ACM TRUST 2027 — Student Travel Grants",
-      "org": "ACM",
-      "end": "2027-01-15",
-      "place": "За рубежом",
-      "mode": "Очно",
-      "topic": "Конференция",
-      "money": "$750–1 000",
-      "open": null,
-      "source": "Справочник",
-      "found": "2026-12-28"
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
-      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-01-15",
-      "place": "Hungary",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
-      "travel": false,
-      "criteria": [
-        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
-      ]
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
-      "title": "University of Pecs Scholarship 2027 in Hungary",
-      "org": "Opportunities Circle",
-      "end": "2027-01-15",
-      "place": "Hungary",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://international.pte.hu/stipendium-hungaricum-scholarship-program",
-      "travel": false,
-      "criteria": [
-        "International students from eligible countries can apply (except EU/EE nationals)."
-      ]
-    },
-    {
-      "cat": 3,
-      "url": "https://www.opportunitiescircle.com/kaist-undergraduate-scholarship/",
-      "title": "KAIST Undergraduate Scholarship 2027 in South Korea",
-      "org": "Opportunities Circle",
-      "end": "2027-01-14",
-      "place": "South Korea",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
-      "travel": false,
-      "criteria": [
-        "All international students applying for KAIST International Student Admission can apply for the scholarship."
       ]
     },
     {
@@ -2305,11 +2204,11 @@
       "open": true,
       "source": "Стипендии",
       "found": "2026-12-30",
+      "official": "https://hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
+      "travel": false,
       "criteria": [
         "Applicants must be non-Chinese citizens in good health."
       ],
-      "official": "https://hi.hlju.edu.cn/dmissions_en/Scholarship/CSC_High_Level.htm",
-      "travel": false,
       "ru": {
         "title": "Стипендия CSC Хэйлунцзянского университета 2027 в Китае",
         "org": "Opportunities Circle",
@@ -2358,6 +2257,164 @@
       ]
     },
     {
+      "cat": 2,
+      "url": "https://social.hse.ru/nk/trips",
+      "title": "Гранты на поездки на научные мероприятия",
+      "org": "НИУ ВШЭ",
+      "end": "",
+      "place": "Россия и другие страны",
+      "mode": "Очно",
+      "topic": "Наука",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://www.ycombinator.com/apply",
+      "title": "Y Combinator Batch",
+      "org": "Y Combinator",
+      "end": "",
+      "place": "США",
+      "mode": "Очно",
+      "topic": "Стартапы",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://iidf.ru/startups/sprint/",
+      "title": "Спринт",
+      "org": "ФРИИ",
+      "end": "",
+      "place": "Москва",
+      "mode": "Онлайн",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 4,
+      "url": "https://i.moscow/accelerator",
+      "title": "Московский акселератор",
+      "org": "Московский инновационный кластер",
+      "end": "",
+      "place": "Москва",
+      "mode": "Уточнить формат",
+      "topic": "Инновации",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 1,
+      "url": "https://yandex.ru/yaintern/",
+      "title": "Стажировки в Яндексе",
+      "org": "Яндекс",
+      "end": "",
+      "place": "Россия",
+      "mode": "Разные форматы",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 1,
+      "url": "https://education.tbank.ru/start/",
+      "title": "Т-Старт",
+      "org": "Т-Банк",
+      "end": "",
+      "place": "Россия",
+      "mode": "Разные форматы",
+      "topic": "ИТ",
+      "money": "",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 2,
+      "url": "https://eigtrust.acm.org/trust2027/student-travel-grants/",
+      "title": "ACM TRUST 2027 — Student Travel Grants",
+      "org": "ACM",
+      "end": "2027-01-15",
+      "place": "За рубежом",
+      "mode": "Очно",
+      "topic": "Конференция",
+      "money": "$750–1 000",
+      "open": null,
+      "source": "Справочник",
+      "found": "2026-12-28"
+    },
+    {
+      "cat": 0,
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "title": "Zyrelyx Global AI Hackathon",
+      "org": "Zyrelyx",
+      "end": "2026-12-31",
+      "place": "Международный",
+      "mode": "Онлайн",
+      "topic": "ИИ",
+      "money": "$14 375",
+      "open": null,
+      "details": [
+        "Machine Learning/AI",
+        "Open Ended",
+        "Web"
+      ],
+      "source": "Devpost",
+      "found": "2026-12-28",
+      "missing": true
+    },
+    {
+      "cat": 1,
+      "url": "https://www.opportunitiescircle.com/hzdr-summer-student-program-in-germany/",
+      "title": "HZDR Summer Student Program in Germany 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-01-24",
+      "place": "Германия",
+      "mode": "Очно",
+      "topic": "Стажировка",
+      "money": "Частичное покрытие",
+      "open": null,
+      "source": "Стажировки",
+      "found": "2026-12-28",
+      "official": "https://www.hzdr.de/db/Cms?pNid=2519",
+      "travel": true,
+      "criteria": [
+        "To be eligible, applicants should currently be a university student studying natural sciences, life sciences, medicine, engineering, technology or related fields."
+      ],
+      "missing": true
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/kaist-undergraduate-scholarship/",
+      "title": "KAIST Undergraduate Scholarship 2027 in South Korea",
+      "org": "Opportunities Circle",
+      "end": "2027-01-14",
+      "place": "South Korea",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": null,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+      "travel": false,
+      "criteria": [
+        "All international students applying for KAIST International Student Admission can apply for the scholarship."
+      ],
+      "missing": true
+    },
+    {
       "cat": 3,
       "url": "https://www.opportunitiescircle.com/si-pioneering-women-in-stem-scholarship/",
       "title": "SI Pioneering Women in STEM Scholarship 2027 in Sweden",
@@ -2367,14 +2424,15 @@
       "mode": "Очно",
       "topic": "Стипендия",
       "money": "Полное покрытие",
-      "open": true,
+      "open": null,
       "source": "Стипендии",
       "found": "2026-12-28",
       "official": "https://si.se/en/apply/scholarships/pioneeringwomeninstem/",
       "travel": true,
       "criteria": [
         "Applicants must be female citizens of one of the ten eligible countries in Africa and Asia (Bangladesh, Kenya, Indonesia, Malaysia, Philippines, Nigeria, Rwanda, Thailand, South Africa, Vietnam)."
-      ]
+      ],
+      "missing": true
     },
     {
       "cat": 3,
@@ -2397,9 +2455,5 @@
       "missing": true
     }
   ],
-  "failed": [
-    "Бакалавриат",
-    "Обмен",
-    "Стипендии"
-  ]
+  "failed": []
 }
