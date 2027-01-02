@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:14:49",
+  "updated": "2027-01-02T13:29:43",
   "items": [
     {
       "cat": 5,
@@ -1107,25 +1107,6 @@
     },
     {
       "cat": 3,
-      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
-      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-01-15",
-      "place": "Hungary",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Бакалавриат",
-      "found": "2026-12-28",
-      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
-      "travel": false,
-      "criteria": [
-        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
-      ]
-    },
-    {
-      "cat": 3,
       "url": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
       "title": "University of Pecs Scholarship 2027 in Hungary",
       "org": "Opportunities Circle",
@@ -1600,25 +1581,6 @@
     },
     {
       "cat": 1,
-      "url": "https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/",
-      "title": "FM Kirby Foundation Summer Internship Program 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-02-26",
-      "place": "США",
-      "mode": "Очно",
-      "topic": "Стажировка",
-      "money": "Оплачивается",
-      "open": true,
-      "source": "Стажировки",
-      "found": "2026-12-28",
-      "official": "https://fmkirbyfoundation.org/internship-program/",
-      "travel": false,
-      "criteria": [
-        "First, the FM Kirby Foundation Summer Internship Program is for college students entering their sophomore, junior, or senior year in the 2027-2028 academic year."
-      ]
-    },
-    {
-      "cat": 1,
       "url": "https://www.opportunitiescircle.com/google-software-developer-internship/",
       "title": "Google Software Developer Internship 2027 in Canada",
       "org": "Opportunities Circle",
@@ -1676,6 +1638,25 @@
     },
     {
       "cat": 1,
+      "url": "https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/",
+      "title": "FM Kirby Foundation Summer Internship Program 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-02-26",
+      "place": "США",
+      "mode": "Очно",
+      "topic": "Стажировка",
+      "money": "Оплачивается",
+      "open": true,
+      "source": "Стажировки",
+      "found": "2026-12-28",
+      "official": "https://fmkirbyfoundation.org/internship-program/",
+      "travel": false,
+      "criteria": [
+        "First, the FM Kirby Foundation Summer Internship Program is for college students entering their sophomore, junior, or senior year in the 2027-2028 academic year."
+      ]
+    },
+    {
+      "cat": 1,
       "url": "https://www.opportunitiescircle.com/rips-summer-internship-in-usa/",
       "title": "RIPS Summer Internship 2027 in USA",
       "org": "Opportunities Circle",
@@ -1695,25 +1676,6 @@
     },
     {
       "cat": 1,
-      "url": "https://www.opportunitiescircle.com/utokyo-amgen-scholars-program-japan/",
-      "title": "UTokyo Amgen Scholars Program in Japan 2027",
-      "org": "Opportunities Circle",
-      "end": "2027-02-01",
-      "place": "Япония",
-      "mode": "Очно",
-      "topic": "Стажировка",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Стажировки",
-      "found": "2026-12-28",
-      "official": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html",
-      "travel": true,
-      "criteria": [
-        "Applicants must be undergraduate students attending colleges or universities across the Asia region that award a bachelor’s degree or its equivalent."
-      ]
-    },
-    {
-      "cat": 1,
       "url": "https://www.opportunitiescircle.com/kyoto-university-amgen-scholars-internship/",
       "title": "KYOTO University Amgen Scholars Internship 2027",
       "org": "Opportunities Circle",
@@ -1729,6 +1691,25 @@
       "travel": true,
       "criteria": [
         "Applicants must be undergraduate students attending colleges or universities in Asia that award a bachelor’s degree or its equivalent."
+      ]
+    },
+    {
+      "cat": 1,
+      "url": "https://www.opportunitiescircle.com/utokyo-amgen-scholars-program-japan/",
+      "title": "UTokyo Amgen Scholars Program in Japan 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-02-01",
+      "place": "Япония",
+      "mode": "Очно",
+      "topic": "Стажировка",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Стажировки",
+      "found": "2026-12-28",
+      "official": "https://www.u-tokyo.ac.jp/en/prospective-students/amgen_program.html",
+      "travel": true,
+      "criteria": [
+        "Applicants must be undergraduate students attending colleges or universities across the Asia region that award a bachelor’s degree or its equivalent."
       ]
     },
     {
@@ -1763,11 +1744,11 @@
       "open": true,
       "source": "Стажировки",
       "found": "2027-01-01",
+      "official": "https://www.nims.go.jp/eng/hr-development/internship.html",
+      "travel": true,
       "criteria": [
         "Applicants must be current undergraduate or graduate students."
       ],
-      "official": "https://www.nims.go.jp/eng/hr-development/internship.html",
-      "travel": true,
       "ru": {
         "title": "Программа стажировок NIMS 2027 в Японии",
         "org": "Opportunities Circle",
@@ -2136,25 +2117,6 @@
     },
     {
       "cat": 3,
-      "url": "https://www.opportunitiescircle.com/al-qasimi-foundation-doctoral-research-grants/",
-      "title": "Al Qasimi Foundation 2027 Doctoral Research Grants",
-      "org": "Opportunities Circle",
-      "end": "2027-03-15",
-      "place": "UAE",
-      "mode": "Очно",
-      "topic": "Стипендия",
-      "money": "Полное покрытие",
-      "open": true,
-      "source": "Стипендии",
-      "found": "2026-12-28",
-      "official": "https://www.alqasimifoundation.com/grants-research",
-      "travel": true,
-      "criteria": [
-        "The Doctoral Research Grant is for PhD scholars who must be currently enrolled as PhD students at accredited universities and be in good academic standing."
-      ]
-    },
-    {
-      "cat": 3,
       "url": "https://www.opportunitiescircle.com/taiwan-icdf-scholarship-program/",
       "title": "Taiwan ICDF Scholarship Program 2027",
       "org": "Opportunities Circle",
@@ -2174,21 +2136,21 @@
     },
     {
       "cat": 3,
-      "url": "https://www.opportunitiescircle.com/anso-cas-twas-unesco-phd-scholarship/",
-      "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship in China 2027",
+      "url": "https://www.opportunitiescircle.com/al-qasimi-foundation-doctoral-research-grants/",
+      "title": "Al Qasimi Foundation 2027 Doctoral Research Grants",
       "org": "Opportunities Circle",
-      "end": "2027-02-28",
-      "place": "Китай",
+      "end": "2027-03-15",
+      "place": "UAE",
       "mode": "Очно",
       "topic": "Стипендия",
       "money": "Полное покрытие",
       "open": true,
       "source": "Стипендии",
       "found": "2026-12-28",
-      "official": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+      "official": "https://www.alqasimifoundation.com/grants-research",
       "travel": true,
       "criteria": [
-        "To be eligible for this scholarship, applicants must not possess Chinese citizenship."
+        "The Doctoral Research Grant is for PhD scholars who must be currently enrolled as PhD students at accredited universities and be in good academic standing."
       ]
     },
     {
@@ -2235,6 +2197,25 @@
       "travel": false,
       "criteria": [
         "The European scholarship is open to students from all over the world."
+      ]
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/anso-cas-twas-unesco-phd-scholarship/",
+      "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship in China 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-02-28",
+      "place": "Китай",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": true,
+      "source": "Стипендии",
+      "found": "2026-12-28",
+      "official": "https://twas.org/opportunity/anso-cas-twasunesco-phd-scholarship",
+      "travel": true,
+      "criteria": [
+        "To be eligible for this scholarship, applicants must not possess Chinese citizenship."
       ]
     },
     {
@@ -2353,6 +2334,26 @@
       "open": null,
       "source": "Справочник",
       "found": "2026-12-28"
+    },
+    {
+      "cat": 3,
+      "url": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
+      "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027",
+      "org": "Opportunities Circle",
+      "end": "2027-01-15",
+      "place": "Hungary",
+      "mode": "Очно",
+      "topic": "Стипендия",
+      "money": "Полное покрытие",
+      "open": null,
+      "source": "Бакалавриат",
+      "found": "2026-12-28",
+      "official": "https://edu.unideb.hu/p/stipendium-hungaricum",
+      "travel": false,
+      "criteria": [
+        "Citizens of Hungary are not eligible to apply for the Hungarian Government Scholarship."
+      ],
+      "missing": true
     },
     {
       "cat": 0,
